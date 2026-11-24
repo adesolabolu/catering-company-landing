@@ -18420,3 +18420,6 @@ figure {
     justify-self: center;
   }
 }
+
+/* hide-platform-badges */
+.w-webflow-badge, .w-hidden-badge, .promotion-labels-wrap, .promotion-label-button, .buy-template { display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important; }
